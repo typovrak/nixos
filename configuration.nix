@@ -290,6 +290,7 @@ in {
 			stripe-cli
 			claude-monitor
 			visidata
+			clever-tools
 	];
 
  	services = {
